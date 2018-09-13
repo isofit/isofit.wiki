@@ -14,7 +14,7 @@ improvements in the near future.
 
 **0.4.1** (2018-09-12)
 
-- Travis auto-deploys to Pypi when master branch is updated (#15)
+- Travis auto-deploys to Pypi when master branch is updated ([#15](https://github.com/isofit/isofit/issues/15))
 
 **0.4.0** (2018-08-29)
 
@@ -23,9 +23,9 @@ improvements in the near future.
 **0.3.1** (2018-08-14)
 
 - PEP8 compliance
-- Calculate probability densities in log space (c2827941e6f2e9b97420e5d475c48cb13fcac640)
-- Stable inversion of near-singular matrices via SVD (af37a9e00b47cb7279a44383919dbff4d23f7fd2)
-- Handle near-singular covariances & state bounds (024631f8f50b8b153ad679b29f0d710ae162c46e)
+- Calculate probability densities in log space
+- Stable inversion of near-singular matrices via SVD
+- Handle near-singular covariances & state bounds
 
 **0.3.0** (2018-08-04)
 
