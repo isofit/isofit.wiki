@@ -1,6 +1,3 @@
-## Version 0.4
-*August 30, 2018*
-
 We are very excited to share this release of ISOFIT with the community\!
 
 The routines and utilities in this codebase fit surface, atmosphere and
@@ -13,9 +10,38 @@ The project is undergoing rapid development, and we are providing an
 early release with the understanding that there will be many changes and
 improvements in the near future.
 
-Release 0.4 introduces significant speed improvements thanks to matrix
-decompositions, just-in-time compilation, and some hashing. Your
-inversions will likely be faster by a factor of two or better.
+## Version History
+
+**0.4.1** (2018-09-12)
+
+- Travis auto-deploys to Pypi when master branch is updated (#15)
+
+**0.4.0** (2018-08-29)
+
+- Significant speed improvements thanks to matrix decompositions, just-in-time compilation, and some hashing.
+
+**0.3.1** (2018-08-14)
+
+- PEP8 compliance
+- Calculate probability densities in log space (c2827941e6f2e9b97420e5d475c48cb13fcac640)
+- Stable inversion of near-singular matrices via SVD (af37a9e00b47cb7279a44383919dbff4d23f7fd2)
+- Handle near-singular covariances & state bounds (024631f8f50b8b153ad679b29f0d710ae162c46e)
+
+**0.3.0** (2018-08-04)
+
+- Release includes a Markov Chain Monte Carlo (MCMC) inversion method to sample directly from the posterior.  This functionality should be considered highly experimental! 
+- Better aerosol parameterization 
+- PEP8 style compliance unit tests
+- Better PEP8 compliance overall
+
+**0.2.0** (2018-07-23)
+
+- Enables radiance correction override in text mode
+- Bug fixes and documentation changes
+
+**0.1.0** (2018-07-08)
+
+- Initial commit
 
 ## Examples
 
