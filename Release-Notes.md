@@ -48,5 +48,5 @@ We are developing the following upgrades for the near future:
 ## Known Issues
 
 Issues will be added as they are discovered. See the [issue
-tracker](https://github.com/davidraythompson/isofit/issues) for more
+tracker](https://github.com/isofit/isofit/issues) for more
 details.
