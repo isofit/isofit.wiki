@@ -12,6 +12,10 @@ improvements in the near future.
 
 ## Version History
 
+**0.4.2** (2018-09-14)
+
+- Includes a fix for the Travis build to skip deployments on cron jobs
+
 **0.4.1** (2018-09-12)
 
 - Travis auto-deploys to Pypi when master branch is updated ([#15](https://github.com/isofit/isofit/issues/15))
