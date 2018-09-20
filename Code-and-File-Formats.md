@@ -5,7 +5,7 @@ isofit/isofit.py - it takes only a single argument, the path to a
 configuration file. You can run it with the syntax:
 
 ``` {.sourceCode .bash}
-python3 surfmodel.py <configuration_file.json>
+python3 isofit.py <configuration_file.json>
 ```
 
 Explanation of Python Files
