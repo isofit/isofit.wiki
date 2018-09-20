@@ -108,7 +108,7 @@ They generally follow UNIX-like file path conventions.
       also be a binary file of similar dimensions and formatting.
       Note that the reflectance does not include any specular or
       emissive component of the estimated reflectance, such as sun
-      glint or (for example) burnging emissive energy from an active
+      glint or (for example) burning emissive energy from an active
       fire.
     -   **algebraic\_inverse\_file**: (optional) The initial solution
       to surface reflectance, following similar formatting
@@ -127,7 +127,7 @@ They generally follow UNIX-like file path conventions.
       uncerainties, partial derivatives of the error function, Clive
       Rodgers-esque "Averaging Kernels," et cetera.
     -   **posterior\_errors\_file**: (optional) Posterior predicted
-      uncertaintyat the retrieval location. In text mode, a single
+      uncertainty at the retrieval location. In text mode, a single
       column ASCII-formatted file containing the marginal standard
       deviations, with one state vector element per line. For binary
       mode, a binary file with similar spatial dimensions as the
@@ -274,7 +274,7 @@ They generally follow UNIX-like file path conventions.
       coverage by a hot black body, as in the case of an active
       fire. The state vector is the same as the multicomponent
       model, but with two additional free parameters corresponding
-      to the black body fracitontemperature and for open water
+      to the black body fraciton temperature and for open water
       spectra, which parameterizes water-leaving reflectance using
       the a bio-optical model of Z. P. Lee, et al (Applied Optics
       41, 2002). It includes six parameters related to CDOM
@@ -292,7 +292,7 @@ They generally follow UNIX-like file path conventions.
       atmospheric parameters and variable geometric parameters to
       fill in a grid of lookup table instances. For each run, it
       calculates optical constants such as the two-path atmospheric
-      tranmsission (combining direct and diffuse), the path
+      transmission (combining direct and diffuse), the path
       radiance, and the spherical albedo at the surface. These are
       cached in the lookup table and interpolated at runtime to
       estimate radiance at sensor. It uses the approximation of a
@@ -333,7 +333,7 @@ They generally follow UNIX-like file path conventions.
 
     -   **statevector**: A dictionary of name-value pairs, one per
       free atmospheric parameter. With just a few exceptions,
-      perameter names should be string values equivalent to their
+      parameter names should be string values equivalent to their
       names in the MODTRAN 6.0 JSON configuration file format, and
       the configuration template file. For example, use the string
       "H2OSTR" to specify the column water vapor abundance. One
@@ -346,7 +346,7 @@ They generally follow UNIX-like file path conventions.
       values: "bounds", a list containing the smallest and largest
       legal value for that parameter; "scale", a scaling factor
       representing a typical prior standard deviation; and "init",
-      the intitial value that should be used that also becomes the
+      the initial value that should be used that also becomes the
       prior mean. The bounds should be the same as, or more
       restricted than, the interval covered by the lookup table grid
       "lut\_grid."
@@ -375,7 +375,7 @@ They generally follow UNIX-like file path conventions.
       beginning and end of a retrieval interval. These intervals are
       used for calculating the model fit to the measurement. For
       Visible/Shortwave Infrared (VSWIR) spectra we recommend
-      specifying disjoint windows that span most of the measruement
+      specifying disjoint windows that span most of the measurement
       but avoid the deepest, opaque atmospheric absorption features
       that do not contain significant signal.
 
