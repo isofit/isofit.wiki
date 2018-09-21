@@ -25,7 +25,7 @@ JSON configuration file:
 python3 surfmodel.py <configuration_file.json>
 ```
 
-It need be run only once at any time before the retrievals toprepare the
+It need be run only once at any time before the retrievals to prepare the
 model.
 
 Configuration Files
