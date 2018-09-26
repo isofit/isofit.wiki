@@ -12,6 +12,17 @@ improvements in the near future.
 
 ## Version History
 
+**0.5.0** (201809-26)
+
+- Cressie 2018 alternative definition of S_hat
+- New aerosol parameterization
+- Permit synthetic mixtures of 2 library spectra
+- Minor enhancements ported in from NN branch
+- Aerosol model modifications and 5-D LUTs
+- Updates to relative azimuth fields, LUT dimensions
+- Bugfix in mixture generation arithmetic
+- Moving sphinx documentation to web wiki
+
 **0.4.2** (2018-09-14)
 
 - Includes a fix for the Travis build to skip deployments on cron jobs
