@@ -12,7 +12,11 @@ improvements in the near future.
 
 ## Version History
 
-**0.5.0** (201809-26)
+**0.5.1** (2018-10-08)
+
+- New parameterization of aerosol model w/ asymmetry
+
+**0.5.0** (2018-09-26)
 
 - Cressie 2018 alternative definition of S_hat
 - New aerosol parameterization
