@@ -16,6 +16,7 @@ improvements in the near future.
 
 - Updates for Caltech ESE156 class
 - Removed unused PARM1 from geometry object and LUT overrides
+- Reverted parameter deletion as a quick bugfix
 
 **0.5.1** (2018-10-08)
 
