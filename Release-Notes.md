@@ -12,6 +12,11 @@ improvements in the near future.
 
 ## Version History
 
+**0.5.2** (2018-12-05)
+
+- Updates for Caltech ESE156 class
+- Removed unused PARM1 from geometry object and LUT overrides
+
 **0.5.1** (2018-10-08)
 
 - New parameterization of aerosol model w/ asymmetry
