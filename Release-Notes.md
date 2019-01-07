@@ -12,6 +12,17 @@ improvements in the near future.
 
 ## Version History
 
+**1.0.0** (2019-01-07)
+
+- Support for instrument parameters in the state vector. This enables:
+  - using the inversion for instrument parameter calibration (both radiometric and spectral)
+  - forward simulation of different instrument (mis-) calibrations.
+  - a more unified and consistent treatment of the three model components
+- Allowing wavelength grids to differ for surface, instrument, and radiative transfer components. This permits e.g., radiative transfer modeling at very high spectral resolution. It removes an arbitrary configuration dependence between the model components that are in principle distinct.
+- Improvements in the readability and generality of the Input and Output routines, via a major refactoring that partitions both activities into the new IO object.
+- Support for forward simulation of full image cubes
+- Permit configuration updates to be fed in via input files. This enables fun things like spatially-dependent priors in image cubes.
+
 **0.5.2** (2018-12-05)
 
 - Updates for Caltech ESE156 class
