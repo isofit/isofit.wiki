@@ -12,6 +12,28 @@ improvements in the near future.
 
 ## Version History
 
+**1.0.4** (2019-05-06)
+
+- Updated aerosol model asymmetry factors
+- Bug fixes for use on binary cubes
+- Other minor bug fixes and formatting updates
+
+**1.0.3** (2019-03-04)
+
+- Minor bug fixes
+- Restoration of MCMC capability
+- New syntax to satisfy test_pep8
+- 6S extensibility
+
+**1.0.2** (2019-02-16)
+
+- Bug fix in radiometry correction file error check
+
+
+**1.0.1** (2019-02-01)
+
+- Better file input/output and "transup" fixes
+
 **1.0.0** (2019-01-07)
 
 - Support for instrument parameters in the state vector. This enables:
