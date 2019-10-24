@@ -12,6 +12,14 @@ improvements in the near future.
 
 ## Version History
 
+**1.0.6** (2019-07-10)
+
+ - Stability improvements for multicomponent surface model (#30)
+
+**1.0.5** (2019-07-10)
+
+ - Heuristic water vapor first guess fix (#31)
+
 **1.0.4** (2019-05-06)
 
 - Updated aerosol model asymmetry factors
