@@ -12,6 +12,11 @@ improvements in the near future.
 
 ## Version History
 
+**1.1.0** (2019-09-10)
+
+ - New 6SV radiative transfer option (#34)
+ - Add __init__.py to tests directory such that tests can be run by appv…
+
 **1.0.6** (2019-07-10)
 
  - Stability improvements for multicomponent surface model (#30)
