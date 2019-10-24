@@ -12,6 +12,18 @@ improvements in the near future.
 
 ## Version History
 
+**1.1.3** (2019-10-09)
+
+ - Update to sequential inversion method (used for initial guesses, etc.) (#38)
+
+**1.1.2** (2019-10-08)
+
+ - Fast segmentation + empirical line analysis for full images (#37)
+
+**1.1.1** (2019-09-25)
+
+ - New utilities, inclusion of MODTRAN LUT cache for examples, JIT bugfix (#35)
+
 **1.1.0** (2019-09-10)
 
  - New 6SV radiative transfer option (#34)
