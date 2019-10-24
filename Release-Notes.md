@@ -14,7 +14,7 @@ improvements in the near future.
 
 **1.1.3** (2019-10-09)
 
- - Update to sequential inversion method (used for initial guesses, etc.) (#38)
+ - Update to sequential inversion method (used for initial guesses, etc.) ([#38](https://github.com/isofit/isofit/pull/38))
 
 **1.1.2** (2019-10-08)
 
