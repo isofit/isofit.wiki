@@ -12,30 +12,42 @@ improvements in the near future.
 
 ## Version History
 
+**1.1.6** (2019-10-18)
+
+ - Addition of distributable archive and updates to conda recipe source field
+
+**1.1.5** (2019-10-18)
+
+ - Fixes import issues in the CLI scripts by moving programs to the bin directory. Utilities are still available separately in their respective directory for infrequent use. ([#43](https://github.com/isofit/isofit/pull/43))
+
+**1.1.4** (2019-10-14)
+
+ - Fix module import issues that require modifying PYTHONPATH ([#40](https://github.com/isofit/isofit/pull/40))
+
 **1.1.3** (2019-10-09)
 
  - Update to sequential inversion method (used for initial guesses, etc.) ([#38](https://github.com/isofit/isofit/pull/38))
 
 **1.1.2** (2019-10-08)
 
- - Fast segmentation + empirical line analysis for full images (#37)
+ - Fast segmentation + empirical line analysis for full images ([#37](https://github.com/isofit/isofit/pull/37))
 
 **1.1.1** (2019-09-25)
 
- - New utilities, inclusion of MODTRAN LUT cache for examples, JIT bugfix (#35)
+ - New utilities, inclusion of MODTRAN LUT cache for examples, JIT bugfix ([#35](https://github.com/isofit/isofit/pull/35))
 
 **1.1.0** (2019-09-10)
 
- - New 6SV radiative transfer option (#34)
+ - New 6SV radiative transfer option ([#34](https://github.com/isofit/isofit/pull/34))
  - Add __init__.py to tests directory such that tests can be run by appv…
 
 **1.0.6** (2019-07-10)
 
- - Stability improvements for multicomponent surface model (#30)
+ - Stability improvements for multicomponent surface model ([#30](https://github.com/isofit/isofit/pull/30))
 
 **1.0.5** (2019-07-10)
 
- - Heuristic water vapor first guess fix (#31)
+ - Heuristic water vapor first guess fix ([#31](https://github.com/isofit/isofit/pull/31))
 
 **1.0.4** (2019-05-06)
 
