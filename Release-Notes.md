@@ -12,6 +12,28 @@ improvements in the near future.
 
 ## Version History
 
+**1.2.1** (2019-11-04)
+
+* Includes the following updates from PR [#46](https://github.com/isofit/isofit/pull/46):
+  * Adds carbon & sulfate signature aerosol model.
+  * Modifies MODTRAN-relevant observer azimuth params.
+  * Enables different mixture choices per source
+  * Minor fixes
+
+**1.2.0** (2019-10-25)
+
+* Includes the following updates from PR [#43](https://github.com/isofit/isofit/pull/43): 
+  * House cleaning of the import order so that local files are imported after
+  * Internalizing of package utilities into utils.py file/submodule.
+  * Merging of all tests to internal test submodule. All tests must pass for CI to pass.
+  * Addition of Isofit and Sunposition classes for non-CLI use, useful for example in creating cross-platform example scripts; the former has a run() method for separating out initialization. The nice thing is that these objects store the model inputs and outputs for subsequent analysis.
+  * Addition of cross-platform Python example scripts
+  * Removal of unused imports - more likely remain
+  * Removal of the utils and tests folder in the base directory
+* Adds scikit-image requirement
+* Updates docs with new install and release steps
+* Removes autodeploy to Pypi from .travis.yml
+
 **1.1.6** (2019-10-18)
 
  - Addition of distributable archive and updates to conda recipe source field
