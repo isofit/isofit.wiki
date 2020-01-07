@@ -12,6 +12,22 @@ improvements in the near future.
 
 ## Version History
 
+**1.4.0** (2020-01-07)
+
+* Closes PR #55:
+  * Predicts high-resolution reflectance uncertainty based on the RSS of per-spectrum instrument noise and radiometric calibration uncertainty
+* Closes PR #49:
+  * Adds global jit_enabled flag (defaults to False) to conditionally enable jit compilation.
+  * Adds global warnings_enabled flag
+  * Corrects the ISOFIT cli command so that it imports isofit.core.isofit and runs within a try-except, rather than defining it separately
+* Tweaks to example code to remove calls to "run()".
+
+**1.3.0** (2019-11-20)
+
+* Closes PR #53, addresses issues #48 and #50
+
+NOTE: This release is not backwards compatible - imports have shifted with the code restructure. Please see examples.
+
 **1.2.1** (2019-11-04)
 
 * Includes the following updates from PR [#46](https://github.com/isofit/isofit/pull/46):
