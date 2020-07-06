@@ -1,3 +1,7 @@
+**Warning, the description below is deprecated and will be removed in future
+versions.  Please see our online [documentation](https://isofit.readthedocs.io/en/latest/index.html)
+for up to data documentation.***
+
 This section presents a high-level introduction to the main ISOFIT
 modules and utilities as well as a description of the file format used
 to run the examples. The top level ISOFIT script is found in
@@ -7,29 +11,6 @@ configuration file. You can run it with the syntax:
 ``` {.sourceCode .bash}
 python3 isofit.py <configuration_file.json>
 ```
-
-Explanation of Python Files
----------------------------
-
-The main ISOFIT codebase is located in the top-level "isofit/"
-directory. In this directory you will find the following:
-
--   isofit.py - Top level executable used to perform surface and
-    atmosphere fitting on individual spectra or imaging spectroscopy
-    data cubes.
--   inverse.py - Inversion via Rodgers et al. optimal estimation.
--   inverse\_mcmc.py - Markov Chain Monte Carlo samples from the
-    posterior distribution.
--   forward.py - Forward model that calculates radiance at sensor from a
-    state vector.
--   geometry.py - Geometry metadata for a single spectrum.
--   instrument.py - Instrument model including noise models.
--   [rt]()\*.py - Different radiative transfer options.
--   [surf]()\*.py - Different surface model options suitable for water
-    and land spectra
--   common.py - Shared functions
--   sunposition.py - A third-party addition authored separately and
-    included here for convenience (MIT License)
 
 ISOFIT Configuration Files
 --------------------------
