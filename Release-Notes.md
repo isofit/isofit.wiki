@@ -1,14 +1,6 @@
-We are very excited to share this release of ISOFIT with the community\!
-
-The routines and utilities in this codebase fit surface, atmosphere and
-instrument models to imaging spectrometer data using an Optimal
-Estimation (OE) approach. This method can be used to perform atmospheric
-correction given a measured calibrated radiance file, either as a single
-spectra text file or as an imaging spectrometer data cube.
-
-The project is undergoing rapid development, and we are providing an
-early release with the understanding that there will be many changes and
-improvements in the near future.
+To help facilitate rapid and dynamic development more explicitly linked
+to code, we've migrated release notes to the [project board](https://github.com/isofit/isofit/projects/4).
+The pre 1.4 history is retained below.
 
 ## Version History
 
