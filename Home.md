@@ -1,4 +1,8 @@
-## ISOFIT Documentation
+## ISOFIT Deveopment
+- [Developer Notes](https://github.com/isofit/isofit/wiki/Developer-Meeting-Notes)
+
+
+## Legacy documentation (to be replaced / deprecated)
 
 - [Release Notes](https://github.com/isofit/isofit/wiki/Release-Notes)
   - [Version History](https://github.com/isofit/isofit/wiki/Release-Notes#version-history)
