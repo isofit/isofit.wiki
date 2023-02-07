@@ -1,5 +1,48 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2022/02/06
+
+dev branch exists
+- Still want to review, but we can be a little faster to try things out
+- TODO: webhooks for auto release.  Niklas as pypi auto upload set up, we just need to add keys on github secrets (Niklas + Phil)
+
+Docker:
+- isofit organization has to happen first
+- Dockerhub id come into place (https://www.docker.com/community/open-source/application/)
+- Migrate from James' docker instance to the isofit one / update documentation
+
+PRs:
+- Black is merged in
+- multisurface_oe is about to go in (still in conflict resolution)
+- Docker PR is merged in!  Docker image exists, CI/CD dev underway (will make CI/CD faster)
+- Profiling PR blocked by multisurface_oe
+
+Ray issue:
+- uses GRPCio, which broke from a new version.  GRPCio folks pulled their latest, and new version is coming
+- ray dashboard issues that Bryce reported were also caused by this
+- no action needed on our side
+
+
+ACIX / NEON
+- Data are now in hand, still need to doe something with them
+
+
+From last week:
+
+Using 3-phases of water fitting for initial guess
+- use a straight 3-phases of water fit....should we use?
+- what's the initial guess for the initial guess?
+- need to investigate some comparisons
+
+Jouni/Nimrod - expanded LUT generation going (for the GPR emulators)
+- Random sampling global LUT, using MLOS and multiple cases (big chn files, ~ 50 MB).
+- Thinking about RTM emulator error in terms of instrument NEdL
+- Planning to stick to high spectral resolution input space
+
+Older open PRs (backburner)
+
+Slack space is migrating!  We have officially deprecated the old channel.
+
 ## 2022/01/30
 
 PRs:
