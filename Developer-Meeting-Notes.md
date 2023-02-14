@@ -1,5 +1,25 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+
+# 2022/02/13
+
+Agenda:
+PRs:
+- multisurface_updates are merged
+- Docker image now has ARM64 and AMD64 hosted on dockerhub
+- Work on hashing covariance
+   - possible solution identified, see the open PR for details.
+- Contributing.rst (add Regina and Nimrod to regular contributors).
+- Examples are underway
+- Auto release is ready (pending webhooks from Phil)
+
+isofit organization - converted!
+- Phil will update repo ownership as necessary
+- Phil will do Dockerhub open-source enrollment
+
+Brief comments on ACIX
+ - the data are in the wrong format, and L1b data is insufficient, but it can work with pre-runs.
+
 # 2022/02/06
 
 dev branch exists
