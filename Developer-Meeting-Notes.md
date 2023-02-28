@@ -1,5 +1,21 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2022/02/27
+
+Agenda:
+
+PRs: 
+- Draft PR for ray module (should be pending this week).  Allows you to turn off ray completely to debug / profile.  Profiling example is also updated w/ this PR.
+- PyPi webhooks are in, needs a merge.
+- Hashing covariance - waiting till profiling example is up to do this.
+
+-ACIX (aqua)
+--Late start, but data download and conversion in progress.
+-David walk on
+--Early SMODE results built off the current codebase.  Adding in skyglint (in additional to water glint). Using OE (apply_oe).
+-Alberto DSWG moving forward!
+--Might just be able to load into memory.
+--Inherit from surface.py, use multicomponent_surface as a template, dcgm_surface.py
 
 # 2022/02/13
 
