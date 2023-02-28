@@ -10,12 +10,12 @@ PRs:
 - Hashing covariance - waiting till profiling example is up to do this.
 
 - ACIX (aqua)
-* Late start, but data download and conversion in progress.
+  * Late start, but data download and conversion in progress.
 - David walk on
-* Early SMODE results built off the current codebase.  Adding in skyglint (in additional to water glint). Using OE (apply_oe).
+  * Early SMODE results built off the current codebase.  Adding in skyglint (in additional to water glint). Using OE (apply_oe).
 - Alberto DSWG moving forward!
-* Might just be able to load into memory.
---Inherit from surface.py, use multicomponent_surface as a template, dcgm_surface.py
+  * Might just be able to load into memory.
+  * Inherit from surface.py, use multicomponent_surface as a template, dcgm_surface.py
 
 # 2022/02/13
 
