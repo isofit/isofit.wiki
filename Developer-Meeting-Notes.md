@@ -1,6 +1,39 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
-# 2022/02/27
+# 2023/03/13
+
+Agenda:
+
+PRs:
+- PRISMA data format
+- Ray debug mode
+- PyPi auto merge
+- Various atmosphere length-scale interpolation
+- setup changes (draft).  Replace setup.py with pyproject.toml and .cfg (more modern practice)
+- dcgm - work to go.  _pb, consider h5, but pb still encapsulates.  Work to go - hook up to apply_oe
+- multisurface_oe - improvements coming
+
+General topics:
+
+- best way to cite isofit
+-- json config for our current zenodo???
+-- JOSS submission
+-- define an author list, and author criteria
+- update the header information for what / how were things run 
+-- Low hanging fruit: Add isofit version to description
+-- tracking config, tracking apply_oe or macroconfig_oe?
+
+
+
+
+
+
+
+
+
+
+
+# 2023/02/27
 
 Agenda:
 
@@ -17,7 +50,7 @@ PRs:
   * Might just be able to load into memory.
   * Inherit from surface.py, use multicomponent_surface as a template, dcgm_surface.py
 
-# 2022/02/13
+# 2023/02/13
 
 Agenda:
 PRs:
@@ -36,7 +69,7 @@ isofit organization - converted!
 Brief comments on ACIX
  - the data are in the wrong format, and L1b data is insufficient, but it can work with pre-runs.
 
-# 2022/02/06
+# 2023/02/06
 
 dev branch exists
 - Still want to review, but we can be a little faster to try things out
@@ -79,7 +112,7 @@ Older open PRs (backburner)
 
 Slack space is migrating!  We have officially deprecated the old channel.
 
-## 2022/01/30
+## 2023/01/30
 
 PRs:
 - Docker - merged!
