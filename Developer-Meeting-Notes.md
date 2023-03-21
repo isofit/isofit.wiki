@@ -1,5 +1,37 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2023/03/20
+
+Agenda:
+
+PRs:
+- ray
+-- patch fixes to previous ray wrapper
+- zenodo json file
+-- can add creators and contributors
+-- action Phil - flush out the full list of authors
+-- Contribution requirement: submission of a PR, starting with 2.0
+- setup changes
+-- adds subcommands: isofit apply_oe normal parameters
+-- requires switch from argparse to click
+-- additional options for developer vs not developer
+-- could add the documentation installation requirements to the developer
+- dcgm surface
+-- needs testing
+-- needs one hookup between surface_model parameter in apply_oe and the expected NN model
+- atm seperation
+-- needs a test for one atm and one sigma
+- multisurface
+- hashing covariance
+-- worth pursuing...seeing somewhere between 50% and 100%.
+-- Niklas to implement
+
+- Extension for ACIX-Aqua 2 week extension
+
+Actions:
+- Use a pre-defined hierarchical file format structure (or filesystem read) as basis for a new LUT
+
+
 # 2023/03/13
 
 Agenda:
