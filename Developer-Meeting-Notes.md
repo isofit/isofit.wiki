@@ -1,5 +1,27 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2023/03/27
+
+Agenda:
+
+PRs:
+- AVIRIS-NG noise
+-- merged!
+- CLI changes
+-- still need to add backwards compatibility
+- split lengthscales
+-- merged!
+- MoG model
+-- keep open for a few more months
+- All others works in progress.
+
+ACIX-Aqua 2 - maybe not?
+ACIX-Land - not yet started, should submit
+
+Keep watching:
+- Use a pre-defined hierarchical file format structure (or filesystem read) as basis for a new LUT
+
+
 # 2023/03/20
 
 Agenda:
