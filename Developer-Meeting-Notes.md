@@ -12,7 +12,7 @@ PRs:
 -- differences between binary files in statevectors
 -- speedup of ~25%
 
-
+Walk on topics:
 - removed current-release.  can remove master and switch default to main
 - can remove logs
 
