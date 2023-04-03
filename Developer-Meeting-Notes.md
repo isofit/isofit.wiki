@@ -1,5 +1,26 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2023/04/03
+
+PRs:
+- documentation updates
+-- updates, not totally working
+- setup changes
+-- now has backwards compatibility to execute scripts directly
+-- can now execute scripts w/o full dependency chain
+- hashing covariance updates
+-- differences between binary files in statevectors
+-- speedup of ~25%
+
+
+- removed current-release.  can remove master and switch default to main
+- can remove logs
+
+- Discussion of future LUT generation support
+
+
+
+
 # 2023/03/27
 
 Agenda:
