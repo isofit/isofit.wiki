@@ -1,5 +1,48 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2023/04/17
+PRs:
+- automatic PyPi upload
+-- previously not working because there was no trigger
+-- updates to enable this to work w/ the web-browser
+-- tested in real time, trigger works
+- bring readme up to date
+-- tiny changes to the readme
+-- accepted in real time by David
+- hashing covariance
+-- test running, no updates
+- setup changes
+-- test to run after hashing covariance, no updates
+- zenodo json
+-- needs updates
+
+multisurface_AI
+- James working on releasing his package
+- Niklas to start implementing the config checks
+- possibility to have a GUI interface for the configs
+
+isofit-tutorial
+- could use better name
+- will get dummy instance
+
+isio
+- fragment IO outside of main isofit (open question)
+- can we build off EnMAP box?
+
+Reach out to EnMAP box team (on file formats and embedding isofit code)
+
+apply_oe lookover for Universal LUT
+- maybe too long
+-- yes!  Let's keep doing this with multisurface_oe (and template_construction)
+- get_angular_grid
+-- funky solution to get well distrubuted LUT through an angular space
+
+LUT breakout
+- decision made to break out LUT generation from LUT use.  radiative_transfer will load in a LUT and use it.  lut_builder will use the various wrappers (e.g. modtran.py) to create said LUT.  LUT will be saved in a common format (e.g. hdf5).
+
+
+
+
 # 2023/04/03
 
 PRs:
