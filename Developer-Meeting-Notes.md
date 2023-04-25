@@ -19,6 +19,7 @@ Walk on Topics:
 - Versioning Numbers
 -- Switch to a date-oriented version number.  E.G. 2!2023.04.0 (Major!YYYY.MM.#), which follows pep.
 -- Revisit if we end up compelling reason
+
 - Universal LUT [prebuilt LUT].  Current formulation:
 -- LUT generation is a stand-alone function
 -- apply_oe (or other wrapper) pre-crops to a new hdf5
