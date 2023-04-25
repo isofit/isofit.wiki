@@ -1,5 +1,32 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2023/04/24
+PRs:
+- Hashing covariance
+-- Speedup unconfirmed. Binary files don't match super precisely. Nimrod down to take a look here
+- Zenodo json file - Phil TBD
+- Setup Changes
+-- Intending to replace setup.py, and add commandline interface.  Version number migrated to help automate release versions and get conda forge working again.
+-- Cleared checks, waiting for Phil.
+-- Initiate new release as soon as integrated.
+- DCGM Surface
+-- It runs, but results unknown.
+- Multisurface AL
+-- Waiting for James' config package
+-- Needs an NTR submission.
+
+Walk on Topics:
+- Versioning Numbers
+-- Switch to a date-oriented version number.  E.G. 2!2023.04.0 (Major!YYYY.MM.#), which follows pep.
+-- Revisit if we end up compelling reason
+- Universal LUT [prebuilt LUT].  Current formulation:
+-- LUT generation is a stand-alone function
+-- apply_oe (or other wrapper) pre-crops to a new hdf5
+-- TBD - should the interpolator be buried here as well
+-- isofit just reads the current hdf5, and uses whatever is there
+
+
+
 # 2023/04/17
 PRs:
 - automatic PyPi upload
