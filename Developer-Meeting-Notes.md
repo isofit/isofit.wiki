@@ -1,5 +1,19 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2023/05/22
+PRs:
+- Setup Changes got merged
+-- boolean keywords changed back to integer to allow backwards compatibility
+-- will resolve some ray-related import issues in automatic conda upload workflow
+
+- Hashing covariance
+-- causes very minor discrepancies between retrieved reflectance
+-- only 10-15% speed up while running on a 128-core cluster
+-- leave PR open and wait until decision about how to move forward with Julia implementation => perhaps simply skip this
+
+- Multisurface AL
+- James' mlky package is pending NTR
+
 # 2023/04/24
 PRs:
 - Hashing covariance
