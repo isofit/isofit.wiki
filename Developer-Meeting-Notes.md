@@ -12,7 +12,7 @@ PRs:
 -- leave PR open and wait until decision about how to move forward with Julia implementation => perhaps simply skip this
 
 - Multisurface AL
-- James' mlky package is pending NTR
+-- James' mlky package is pending NTR
 
 # 2023/04/24
 PRs:
