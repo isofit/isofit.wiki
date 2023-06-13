@@ -1,5 +1,19 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2023/06/12
+
+- PRs
+-- ray timeout initiation default (tmp directory issue).  Future consideration is the force-casting issue (see PR for details)
+-- arm64 installation - ongoing, James to issue update soon and we can merge
+-- EWT model 
+- LUTs
+-- large LUT generation from some wrapper scripts (not being ported in, because likely hardware specific)
+-- LUT hdf5 new class to be created
+-- New class (or .py file with the class) will contain subsetting routine
+-- New class will include things like spatial resample, wavelength grid safety checks, etc., as well as own the instantiation of an interpolator, as lut_interpolator.py currently does.
+- NEON
+-- Tabled for next meeting
+
 # 2023/05/22
 PRs:
 - Setup Changes got merged
