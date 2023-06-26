@@ -1,5 +1,18 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2023/06/26
+- PRs
+-- architecture update - merged in meeting!
+-- CLI Improvements: Mlky approved for open source!
+-- Needs more testing, but basic code is there.  Phil to write demo
+-- Hashing covariance: kindof works, but only gets 10-15%.  Leave it out for now to keep things simple, save the PR for now.
+-- Zenodo file (Phil)
+-- DCGM: Phil lint dcgm...
+-- AI multisurface - can wait for next
+- LUT work
+-- not much now, stay tuned for next week!
+- open source docker program -- unresponsive....try to restart?
+
 # 2023/06/12
 
 - PRs
