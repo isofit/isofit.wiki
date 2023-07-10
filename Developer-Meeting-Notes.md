@@ -1,5 +1,16 @@
 This will serve as an archive for regular develop meeting notes - contact @pgbrodrick to join the meetings.
 
+# 2023/07/10
+- click fix - move forward asap
+-- trigger a new release
+- block diagonal
+-- turning out to be operationally challenging
+-- let's fold in the PR, but hold for EMIT.
+
+- LUT code coming!
+
+- Need to be careful with deprecating old Python environments (e.g. 3.7) - can cause issues w/ legacy hardware.
+
 # 2023/06/26
 - PRs
 -- architecture update - merged in meeting!
